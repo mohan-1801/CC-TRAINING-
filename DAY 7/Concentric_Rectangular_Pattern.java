@@ -12,6 +12,7 @@ public class Concentric_Rectangular_Pattern
  	    int n,i,j,ans;
 	  Scanner sc=new Scanner(System.in);
 	  n=sc.nextInt();
+	  sc.close();
 	  for(i=0;i<(2*n)-1;i++,System.out.println())
 	  for(j=0;j<(2*n)-1;j++)
 	  {

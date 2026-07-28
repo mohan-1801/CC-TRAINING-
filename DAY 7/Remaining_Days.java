@@ -8,6 +8,7 @@ public class Remaining_Days
 	  d=sc.nextInt();
 	  m=sc.nextInt();
 	  y=sc.nextInt();
+	  sc.close();
 	  switch(m)
 	  {
 	   case 1:sum+=31;
