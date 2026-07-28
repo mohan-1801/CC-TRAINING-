@@ -22,6 +22,7 @@ class Encapsulation
 	    operation op=new operation();
 	    operations ops=new operations();
 	    Scanner sc=new Scanner(System.in);
+        sc.close();
 	    System.out.println(op.sub(sc.nextInt(),sc.nextInt()));
 	    System.out.println(ops.add(sc.nextInt(),sc.nextInt()));
 	    
